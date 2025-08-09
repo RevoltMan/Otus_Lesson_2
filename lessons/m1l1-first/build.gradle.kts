@@ -1,12 +1,5 @@
 plugins {
-    kotlin("jvm") version "2.0.10"
-}
-
-group = "ru.otus.otuskotlin.marketplace"
-version = "1.0-SNAPSHOT"
-
-repositories {
-    mavenCentral()
+    kotlin("jvm")
 }
 
 dependencies {
@@ -16,6 +9,7 @@ dependencies {
 tasks.test {
     useJUnitPlatform()
 }
+
 kotlin {
     jvmToolchain(17)
 }
